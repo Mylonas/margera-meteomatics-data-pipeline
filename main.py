@@ -1,12 +1,14 @@
 # load packages
 import datetime as dt
+import os
+
 import meteomatics.api as api
 import pandas as pd
 from sqlalchemy import create_engine
 
-# authenticate api
-username = 'it_mylonas_michalis'
-password = '41oTPBDn2d'
+# authenticate api — set METEOMATICS_USERNAME and METEOMATICS_PASSWORD env vars
+username = os.environ["METEOMATICS_USERNAME"]
+password = os.environ["METEOMATICS_PASSWORD"]
 
 # set constant parameters
 days = 6
