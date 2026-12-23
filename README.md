@@ -1,6 +1,6 @@
 # margera-meteomatics-data-pipeline
 
-A Python pipeline that fetches 6-day weather forecast data (temperature, precipitation, wind speed) for Larnaca, Athens, and Cardiff via the [Meteomatics API](https://www.meteomatics.com/en/api/), then stores the results in a local SQLite database.
+A Python pipeline that fetches 6-day weather forecast data (temperature, precipitation, wind speed) for Larnaca, Athens, and Cardiff via the [Meteomatics API](https://www.meteomatics.com/en/api/getting-started/), then stores the results in a local SQLite database.
 
 ## Contents
 
@@ -11,14 +11,14 @@ A Python pipeline that fetches 6-day weather forecast data (temperature, precipi
 ## Prerequisites
 
 - Python 3.8+
-- A [Meteomatics API](https://www.meteomatics.com/en/sign-up-weather-api-free-basic-plan/) account
+- A [Meteomatics API](https://www.meteomatics.com/en/weather-api/#form) account
 
 ## Installation
 
 ```bash
 git clone https://github.com/Mylonas/margera-meteomatics-data-pipeline.git
 cd margera-meteomatics-data-pipeline
-pip install meteomatics pandas sqlalchemy
+pip install -r requirements.txt
 ```
 
 ## Configuration
@@ -36,7 +36,7 @@ export METEOMATICS_PASSWORD=your_password
 python main.py
 ```
 
-The script fetches a 6-day hourly forecast for three cities and writes the results to `mydatabase.db`.
+The script fetches a 6-day forecast at 24-hour intervals for three cities and writes the results to `mydatabase.db`.
 
 ## Functions
 

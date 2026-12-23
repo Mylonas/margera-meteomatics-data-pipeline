@@ -71,7 +71,7 @@ print(weekly_forecast_per_city(forecasts, "larnaca"))
 def average_temp_of_last_week(df, city):
     filtered_df = df[df['city'] == city]
     average_temp = filtered_df['temp'].mean()
-    print(f"Average temperature for the last 7 days in {city}: {average_temp:.2f}°C")
+    print(f"Average forecast temperature over the next {days} days in {city}: {average_temp:.2f}°C")
     return average_temp
 
 # example for average temp
